@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+    <!--this head is responsible for the whole thing in the header part(all decoration for the name of a webpage)-->
+    <head>
+        <title>
+            Navy form
+        </title>
+        <link rel="stylesheet" href="index.css">
+    </head>
+
+    <!--this body is responsible for the whole thing in a web browser-->
+    <body>
+      <form action="index.php" method="post  ">
+          <fieldset>
+            <div class="navy">
+                NAVY FORM
+            </div>
+            <p>
+                Ensure you read through before filling any of these form
+                <input required type="checkbox" name="" id="">
+            </p>
+            <div class="personal-info">
+                <div  class="name">
+                    first-name  
+                    <input required type="text" >
+                </div>
+                <div  class="middle-name">
+                    Middle-name  
+                    <input required type="text" >
+                </div>
+                <div  class="last-name">
+                    last-name  
+                    <input required type="text" >
+                </div>
+                <div  class="age">
+                    Age  
+                    <input required type="number" >
+                </div>
+                <div class="date">
+                    Date of birth
+                    <input required type="date">
+                </div>
+                <div class="place">
+                    Place of birth
+                    <input required type="place">
+                </div>
+                <div class="nationality">
+                    Nationality
+                    <input required type="nationality">
+                </div>
+            </div>
+
+            <div class="contact-info">
+                <div class="address">
+                    Address
+                    <input required type="address">
+                 </div>
+                 <div class="number">
+                    Phone-number
+                    <input required type="number">
+                </div>
+                 <div class="email">
+                    Email address
+                    <input required type="email">
+                 </div>
+            </div>
+            <div class="identification">
+                <div class="ssn">
+                    Social Security number
+                    <input required type="number">
+                </div>
+                <div class="ps">
+                    Passport 
+                    <input required type="file" accept="image/*">
+                </div>
+                <div class="dln">
+                    Driver license number 
+                    <input required type="number">
+                </div>
+            </div>
+            <div class="education">
+                <div class="HLEC">
+                    Highest Level of Education Completed 
+                    <input required type="text">
+                </div>
+                <div class="IA">
+                    Institution attended 
+                    <input required type="text">
+                </div>
+                <div class="degree earned">
+                    Degree earned
+                    <label for="degrees"><select name="" id="">
+                            <option value="High school diploma">High school diplomaa's</option>
+                            <option value="bachelor">Bachelor's</option>
+                            <option value="master">Master's</option>
+                            <option value="phd">PhD</option>
+                            <option value="certificate">Certificate's</option>
+                            <option value="diploma">Diploma</option>
+                            </select>
+                    </label>
+                </div>
+            </div>
+            <div class="health-info">
+                <div class="HI">
+                    Medical History
+                    <input required type="text">
+                </div>
+                <div class="ALLERGIES">
+                    ALLERGIES
+                    <input required type="text">
+                </div>
+                <div class="MEDICATION">
+                    Medication
+                    <input required type="text">
+                </div>
+            </div>
+            <div class="declaration-signature">
+                <div class="truth-accuracy">
+                    Statement of truth and accuracy
+                    <input required type="text">
+                    </div>
+                </div class="applicant-signature">
+                    Applicant's signature
+                    <input required type="file" accept="signature">
+                </div>
+            </div>
+            <p>
+                I declare that the information provided is true and accurate to the best of my knowledge. <input type="checkbox" required name="" id="">
+            </p>
+            <div class="button-container">
+                <input type="submit" class="submit-button" name="" id="">
+            </div>
+        </fieldset>
+      </form>
+    </body>
+</html

@@ -1,0 +1,178 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+fieldset {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    border: 1px solid #ddd;
+}
+
+.navy {
+    font-size: 2em;
+    font-weight: bold;
+    text-align: center;
+    color: #003366; /* Navy blue */
+    margin-bottom: 20px;
+}
+
+p {
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 0.9em;
+    color: #555;
+}
+
+.personal-info,
+.contact-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.personal-info div,
+.contact-info div {
+    display: flex;
+    flex-direction: column;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+input[type="place"], /* Note: 'place' is not a standard HTML input type */
+input[type="nationality"], /* Note: 'nationality' is not a standard HTML input type */
+input[type="address"], /* Note: 'address' is not a standard HTML input type */
+input[type="email"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-top: 5px;
+    font-size: 1em;
+}
+
+input[type="checkbox"] {
+    margin-left: 10px;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .personal-info,
+    .contact-info {
+        grid-template-columns: 1fr;
+    }
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+
+.identification,
+.education,
+.health-info {
+    background-color: #ebe4e4;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.identification div,
+.education div,
+.health-info div {
+    margin-bottom: 15px;
+}
+
+.identification label,
+.education label,
+.health-info label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="number"],
+input[type="text"],
+select {
+    width: calc(100% - 22px); /* Account for padding and border */
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+}
+
+input[type="file"] {
+    width: 100%;
+    padding: 8px 0;
+}
+
+select {
+    height: auto; /* Allow select to adjust height based on content */
+    min-height: 38px; /* Ensure a minimum height for single-line selects */
+}
+
+.degree-earned label {
+    margin-bottom: 0; /* Adjust spacing for the select label */
+}
+
+/* Optional: Style for focus states */
+input:focus,
+select:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+/* Styles for the button itself */
+.submit-button {
+    /* Basic display and size */
+    display: inline-block;
+    padding: 12px 24px;
+    
+    /* Text styling */
+    text-decoration: none; /* Removes the default underline from the link */
+    color: white; /* Text color */
+    font-size: 16px;
+    font-weight: bold;
+    
+    /* Appearance */
+    background-color: #007bff; /* A nice blue color */
+    border: none;
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Changes the cursor to a hand pointer */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    
+    /* Smooth transitions for hover effects */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Hover effect */
+.submit-button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+    transform: translateY(-2px); /* Lifts the button slightly on hover */
+}
+
+/* The container centers the button on the page */
+.button-container {
+    text-align: center; /* Centers the inline-block element */
+    margin-top: 20px; /* Adds some space above the button */
+    margin-bottom: 20px; /* Adds some space below the button */
+}
